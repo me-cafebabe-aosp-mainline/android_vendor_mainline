@@ -45,8 +45,9 @@ and would break builds of devices that do not use `generic_init`.
 | `fstab.generic_init.addon.*` | Optional addon fstabs, in the ramdisk |
 
 The mounted system needs `/system/etc/ueventd.rc` for the second run.
-The example device trees are `device/mainline/generic` (ramdisk) and
-`device/apple/snowcastle` (ramdisk and recovery).
+The example device trees are `device/mainline/generic` (ramdisk),
+`device/apple/snowcastle` (ramdisk and recovery) and
+`device/samsung/ss8916` (ramdisk and recovery).
 
 ## Build flags
 

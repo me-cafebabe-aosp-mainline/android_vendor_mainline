@@ -41,7 +41,7 @@ differs is which features they use:
 |------|--------------|
 | `device/mainline/generic` | Everything, because the hardware is unknown: partitions are found at boot, the Android directory can be on any disk or in an ISO, `androidboot.mount_*` is chosen per install method, and an addon fstab from the ramdisk adds the rest |
 | `device/samsung/ss8916` | The images of the Android directory on the `userdata` partition (`androidboot.android_dir_dev=PARTLABEL=userdata`, `mount_system=imgs`, `mount_userdata=bind_mount_dir`) and the firmware from its `firmware` subdirectory (`mount_firmware=only_android_dir`), so the phone's partition table stays untouched. The other partitions come from a normal fstab |
-| `device/apple/snowcastle` | Two layouts, chosen by `SNOWCASTLE_PARTITION_SCHEME`: `apfs` takes images and firmware from the Android directory with `tmpfs` as userdata, and `normal` uses the standard partitions (`std_parts`). It is optional (`SNOWCASTLE_USE_GENERIC_INIT`), and the firmware generation script reads the directory that `generic_init` mounted |
+| `device/apple/snowcastle` | An unusual partition layout (Apple's APFS, chosen at build time by `SNOWCASTLE_PARTITION_SCHEME`; the other choice is standard partitions): images and firmware come from the Android directory and userdata is `tmpfs`. The firmware is generated during boot by a script that reads the directory `generic_init` mounted. It is optional (`SNOWCASTLE_USE_GENERIC_INIT`) |
 
 ## What it adds to AOSP init
 

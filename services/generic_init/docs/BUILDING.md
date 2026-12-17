@@ -4,7 +4,7 @@
 package for your variant, point `rdinit=` at it.
 
 This page lists what to wire up. Builds and tests follow
-`hardware/mainline/common/docs/WORKFLOW.md`.
+the `general` skill ("Rules for AI Agents").
 
 ## Modules
 

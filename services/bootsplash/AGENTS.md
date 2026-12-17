@@ -2,7 +2,7 @@
 
 Follow `hardware/mainline/common/AGENTS.md` and its relevant `docs/` guidance,
 except this is a standalone system_ext utility and does not live in an APEX.
-Builds, tests and deploying follow `hardware/mainline/common/docs/WORKFLOW.md`: ask the user
+Builds, tests and deploying follow the `general` skill ("Rules for AI Agents"): ask the user
 first.
 
 - Do not write after the graphics HAL owns the display or change a HAL to make

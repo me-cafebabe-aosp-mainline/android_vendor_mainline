@@ -13,12 +13,12 @@ relate and where each kind of change goes.
 | Which repo, which docs | `docs/REPOSITORIES.md` |
 | Review a change | `docs/review.md` |
 | Work on `generic_init` | `services/generic_init/docs/README.md` |
-| Standards, workflow | `hardware/mainline/common/docs/` |
+| Standards, workflow | `code-style`, `git-commit-style`, `implementing-generic-hals`, `general` skills |
 
 ## Hard rules
 
 - No Android build, flashing or test without asking the human first
-  (`hardware/mainline/common/docs/WORKFLOW.md`).
+  (`general` skill, "Rules for AI Agents").
 - Do not search from the AOSP tree root.
 - Only add components here that need `//vendor:__subpackages__`
   visibility; otherwise use `device/mainline/common`.

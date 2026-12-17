@@ -117,8 +117,8 @@ The common repos stay SoC vendor neutral.
 | Bring up a device | `device/mainline/common/docs/README.md` |
 | Qualcomm specifics | `device/mainline/qcom-common/docs/README.md` |
 | Work on the common repos | `device/mainline/common/docs/DEVELOPING.md` |
-| Code style, commits, workflow, scope | `hardware/mainline/common/docs/` |
-| Add a HAL | `hardware/mainline/common/docs/WIRING_A_HAL.md` |
+| Code style, commits, workflow, scope | `code-style`, `git-commit-style`, `implementing-generic-hals`, `general` skills |
+| Add a HAL | `implementing-generic-hals` skill ("Wiring into a mainline device tree") |
 | Review a change | `vendor/mainline/docs/review.md`, `hardware/mainline/common/docs/REVIEW.md` |
 | Generic tree | `device/mainline/generic/docs/` |
 | The `generic_init` init program | `vendor/mainline/services/generic_init/docs/README.md` |
@@ -127,7 +127,7 @@ The common repos stay SoC vendor neutral.
 ## Rules for every session
 
 - No Android build, flashing or test without asking the human first
-  (`hardware/mainline/common/docs/WORKFLOW.md`).
+  (`general` skill, "Rules for AI Agents").
 - Do not search from the AOSP tree root.
 - Read the repo's `AGENTS.md` before touching it.
 - Keep device specifics in device trees and vendor specifics in vendor trees.

@@ -11,7 +11,7 @@ relate and where each kind of change goes.
 | Task | Read |
 |------|------|
 | Which repo, which docs | `docs/REPOSITORIES.md` |
-| Review a change | `docs/review.md` |
+| Review a change | `docs/REVIEW.md` |
 | Work on `generic_init` | `services/generic_init/docs/README.md` |
 | Standards, workflow | `code-style`, `git-commit-style`, `implementing-generic-hals`, `general` skills |
 

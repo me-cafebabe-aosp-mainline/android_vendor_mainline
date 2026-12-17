@@ -107,7 +107,7 @@ The common repos stay SoC vendor neutral.
 | Hosting | All mainline repositories are in the GitHub organization `me-cafebabe-aosp-mainline` (manifest remote `Mainline`). Dependencies come from their own upstreams |
 | Manifests | A `local_manifests` repo with `mainline/*.xml`, groups start with `mainline` |
 | Branch | `lineage-24.0` is current; older Android versions have their own branches |
-| Review | Pull requests on GitHub, see `docs/review.md` |
+| Review | Pull requests on GitHub, see `docs/REVIEW.md` |
 | Standards | `hardware/mainline/common/docs/` |
 
 ## Where the docs live
@@ -119,7 +119,7 @@ The common repos stay SoC vendor neutral.
 | Work on the common repos | `device/mainline/common/docs/DEVELOPING.md` |
 | Code style, commits, workflow, scope | `code-style`, `git-commit-style`, `implementing-generic-hals`, `general` skills |
 | Add a HAL | `implementing-generic-hals` skill ("Wiring into a mainline device tree") |
-| Review a change | `vendor/mainline/docs/review.md`, `hardware/mainline/common/docs/REVIEW.md` |
+| Review a change | `vendor/mainline/docs/REVIEW.md`, `hardware/mainline/common/docs/REVIEW.md` |
 | Generic tree | `device/mainline/generic/docs/` |
 | The `generic_init` init program | `vendor/mainline/services/generic_init/docs/README.md` |
 | The installer of the generic tree | `packages/apps/MainlineGenericSystemInstaller/README.md` |

@@ -17,9 +17,6 @@ relate and where each kind of change goes.
 
 ## Hard rules
 
-- No Android build, flashing or test without asking the human first
-  (`general` skill, "Rules for AI Agents").
-- Do not search from the AOSP tree root.
 - Only add components here that need `//vendor:__subpackages__`
   visibility; otherwise use `device/mainline/common`.
 - Keep `docs/REPOSITORIES.md` in sync when a repo is added or removed
